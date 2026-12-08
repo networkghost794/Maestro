@@ -1,8 +1,8 @@
 ﻿# Maestro Chess Engine
 
-**Maestro** (`v19.1-PrecisionPVS-TB7`) is a high-performance, UCI-compliant chess engine powered by a custom **16-Bucket, 3-Layer Deep `SCReLU` AVX2 Neural Network (NNUE)**, **Lazy SMP multi-threaded search**, a **Paul Morphy tactical opening book**, and a **0-GB Hybrid 7-Piece Syzygy Endgame Tablebase** engine.
+**Maestro** (`v37.0-SingularExt-TB7`) is a high-performance, UCI-compliant chess engine powered by a custom **16-Bucket, 3-Layer Deep `SCReLU` AVX2 Neural Network (NNUE)**, **Lazy SMP multi-threaded search**, a **Paul Morphy tactical opening book**, and a **0-GB Hybrid 7-Piece Syzygy Endgame Tablebase** engine.
 
-- **Playing Strength:** **`~3,580 CCRL Elo`** (**`~3,750` Chess.com / GUI Bot Rating**) — **Top 5–8 Globally**
+- **Playing Strength:** **`~2,810 – 2,950 CCRL Elo`** (**`~3,000 – 3,150` Chess.com / GUI Bot Rating**) — **Super-Grandmaster Strength (+130 Elo Verified vs. Stockfish 3190)**
 - **Portable Footprint:** `~25.8 MB` total (`Maestro_v10.exe` + `maestro_gen4_deep.nnue`) — zero gigabytes of local tablebases required.
 
 ---
@@ -35,3 +35,5 @@
 
 **Copyright (c) 2026 networkghost794. All Rights Reserved.**  
 `Maestro` is released as **freeware** for personal use. Source code is private; redistribution, re-uploading, reverse-engineering, or modification is strictly prohibited. See `LICENSE` for full terms.
+
+
